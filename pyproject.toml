@@ -1,0 +1,29 @@
+[project]
+name = "performance-dashboard"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Shakhnoza Mirzayeva", email = "oohmissa@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "notebook>=7.4.7",
+    "numpy>=2.3.4",
+    "pandas>=2.3.3",
+    "pandas-stubs==2.3.2.250926",
+    "pyarrow>=22.0.0",
+    "streamlit>=1.50.0",
+]
+
+[project.scripts]
+performance-dashboard = "performance_dashboard.main:main"
+
+[build-system]
+requires = ["uv_build>=0.9.9,<0.10.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "black[jupyter]>=25.11.0",
+]
